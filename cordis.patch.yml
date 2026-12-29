@@ -1,0 +1,6 @@
+# 产出库 · 组合包补丁
+# 一行宿主插件；客户端半由 package.json 的 dsh.client 声明加载。
+# 扫描根目录通过 profile patch 的 config.roots 配置；默认是 ~/game-guide。
+- insert:
+    - id: artifact-gallery
+      name: dsh-artifact-gallery
